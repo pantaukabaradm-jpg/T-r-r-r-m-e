@@ -1,1 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TerMe Lite — Media Player, Studio, Docs &amp; Prayer Tools</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root {
+      --bg: #051317;
+      --surface: #0a1f25;
+      --border: #133b42;
+      --emerald: #10b981;
+      --cyan: #22d3ee;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #0d3238 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    nav {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 18px;
+    }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--cyan); }
 
+    .hero {
+      max-width: 1020px;
+      margin: 18px auto 40px;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      background: linear-gradient(135deg, #ffffff 35%, #5eead4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lead {
+      max-width: 650px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      transition: transform 0.15s, filter 0.15s;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--emerald), var(--cyan));
+      color: #04211e;
+    }
+    .btn-ghost {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .banner-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .banner-wrap img { width: 100%; display: block; }
+
+    .section {
+      max-width: 1020px;
+      margin: 56px auto;
+      padding: 0 20px;
+    }
+    .section h2 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 26px;
+      color: #ecfdf5;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card .ico { font-size: 26px; margin-bottom: 10px; }
+    .card h3 { margin: 0 0 8px; font-size: 16.5px; color: #fff; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px 44px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    footer a { color: #5eead4; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="TerMe Lite">
+      <span>TerMe Lite</span>
+    </a>
+    <div class="nav-links">
+      <a href="#fitur">Fitur</a>
+      <a href="privacy-policy.html">Kebijakan Privasi</a>
+      <a href="mailto:bangketadm@gmail.com">Kontak</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="pill">Ringan ~1 MB • Tanpa Iklan • 100% Privasi Lokal</span>
+    <h1>Satu Aplikasi Ringan untuk Media, Dokumen &amp; Aktivitas Harian</h1>
+    <p class="lead">
+      TerMe Lite menghadirkan pemutar musik &amp; video, studio editor audio/video, pembaca dokumen PDF/Word/Excel,
+      widget cuaca resmi BMKG &amp; jadwal shalat, serta brankas privasi lokal dalam satu aplikasi super ringan.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#fitur">✨ Lihat Fitur Utama</a>
+      <a class="btn btn-ghost" href="privacy-policy.html">🛡️ Baca Kebijakan Privasi</a>
+    </div>
+    <div class="banner-wrap">
+      <img src="banner.png" alt="TerMe Lite Banner">
+    </div>
+  </header>
+
+  <section class="section" id="fitur">
+    <h2>Fitur Unggulan TerMe Lite</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">🎵</div>
+        <h3>Pemutar Musik &amp; Video</h3>
+        <p>Pemutaran latar belakang mulus, lirik, visualizer interaktif, dan equalizer bawaan untuk semua file media lokal Anda.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🎛️</div>
+        <h3>Media Studio &amp; Perekam</h3>
+        <p>Perekam suara jernih, pemotong &amp; editor audio, serta editor video ringan langsung di perangkat tanpa watermark.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📄</div>
+        <h3>Document Studio</h3>
+        <p>Buka dan kelola dokumen PDF, Word (DOCX), Excel (XLSX), CSV, dan teks dengan aman menggunakan pemilih file Android.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🌤️</div>
+        <h3>Cuaca BMKG &amp; Jadwal Shalat</h3>
+        <p>Widget layar utama lengkap dengan jam bergaya modern/LED, prakiraan cuaca resmi BMKG, dan pengingat adzan 5 waktu.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🔒</div>
+        <h3>Ruang Rahasia &amp; Brankas Privat</h3>
+        <p>Simpan file sensitif terenkripsi 100% lokal dengan kunci PIN/Gestur serta browser incognito tanpa riwayat.</p>
+      </div>
+      <div class="card">
+        <div class="ico">⚡</div>
+        <h3>Super Ringan &amp; Tanpa Iklan</h3>
+        <p>Dioptimalkan dengan ukuran sekitar 1 MB, bebas iklan, dan tidak mengumpulkan data pribadi ke server mana pun.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>TerMe Lite</strong> (<code>com.dewa.terme</code>) &bull; Dukungan: <a href="mailto:bangketadm@gmail.com">bangketadm@gmail.com</a></p>
+    <p><a href="privacy-policy.html">Kebijakan Privasi (Privacy Policy)</a></p>
+    <p>&copy; 2026 TerMe Lite. All rights reserved.</p>
+  </footer>
+</body>
+</html>
