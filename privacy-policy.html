@@ -4,75 +4,138 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kebijakan Privasi — TerMe Lite</title>
+  <link rel="icon" type="image/png" href="icon.png">
   <style>
+    :root {
+      --bg: #051317;
+      --surface: #0a1f25;
+      --border: #133b42;
+      --emerald: #10b981;
+      --cyan: #22d3ee;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
     body {
+      margin: 0;
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      max-width: 820px;
+      background: radial-gradient(circle at 20% 0%, #0d3238 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    nav {
+      max-width: 860px;
       margin: 0 auto;
-      padding: 28px 20px 60px;
-      line-height: 1.65;
-      color: #1e293b;
-      background: #f8fafc;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 17px;
+    }
+    .brand img { width: 34px; height: 34px; border-radius: 9px; }
+    .back-link {
+      color: #5eead4;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .wrap {
+      max-width: 860px;
+      margin: 8px auto 60px;
+      padding: 0 20px;
     }
     .card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
-      border: 1px solid #e2e8f0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
-    h1 { color: #0f172a; margin-top: 0; font-size: 26px; }
-    h2 { color: #0f766e; font-size: 18px; margin-top: 26px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
     .badge {
       display: inline-block;
-      background: #d1fae5;
-      color: #065f46;
-      padding: 4px 10px;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      padding: 4px 12px;
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
       margin-bottom: 12px;
     }
+    h1 { margin: 0 0 8px; font-size: 28px; color: #fff; }
+    h2 {
+      color: #5eead4;
+      font-size: 18px;
+      margin-top: 28px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li { color: #cbd5e1; font-size: 14.5px; }
     ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    .footer { margin-top: 30px; font-size: 13px; color: #64748b; text-align: center; }
+    li { margin-bottom: 8px; }
+    a { color: #22d3ee; }
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <span class="badge">TerMe Lite • com.dewa.terme</span>
-    <h1>Kebijakan Privasi / Privacy Policy</h1>
-    <p><strong>Terakhir diperbarui:</strong> 12 Desember 2026</p>
+  <nav>
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="TerMe Lite">
+      <span>TerMe Lite</span>
+    </a>
+    <a class="back-link" href="index.html">&larr; Kembali ke Beranda</a>
+  </nav>
 
-    <p><strong>TerMe Lite</strong> berkomitmen melindungi privasi pengguna. Aplikasi ini dirancang agar seluruh pemrosesan media, dokumen, dan brankas privat berjalan <strong>100% secara lokal di perangkat Anda</strong> tanpa pengumpulan data pribadi ke server pengembang.</p>
+  <main class="wrap">
+    <div class="card">
+      <span class="badge">TerMe Lite • com.dewa.terme</span>
+      <h1>Kebijakan Privasi / Privacy Policy</h1>
+      <p><strong>Terakhir diperbarui:</strong> 12 Desember 2026</p>
 
-    <h2>1. Data yang Tidak Kami Kumpulkan</h2>
-    <ul>
-      <li>Kami <strong>tidak</strong> mengumpulkan, menyimpan, menjual, atau membagikan data pribadi pengguna (nama, email, nomor telepon, kontak, foto, video, atau dokumen) ke server pihak mana pun.</li>
-      <li>Aplikasi ini <strong>tidak menampilkan iklan</strong> dan <strong>tidak menggunakan Advertising ID</strong> maupun SDK pelacakan pihak ketiga.</li>
-      <li>File yang Anda simpan di <strong>Brankas Privat (Ruang Rahasia)</strong> dienkripsi dan disimpan sepenuhnya di penyimpanan internal perangkat Anda.</li>
-      <li><strong>Browser Privat</strong> secara otomatis menghapus riwayat penjelajahan, cookie, dan cache saat ditutup.</li>
-    </ul>
+      <p><strong>TerMe Lite</strong> berkomitmen melindungi privasi pengguna. Aplikasi ini dirancang agar seluruh pemrosesan media, dokumen, dan brankas privat berjalan <strong>100% secara lokal di perangkat Anda</strong> tanpa pengumpulan data pribadi ke server pengembang.</p>
 
-    <h2>2. Penggunaan Izin Perangkat (Permissions)</h2>
-    <ul>
-      <li><strong>Internet &amp; Status Jaringan (INTERNET, ACCESS_NETWORK_STATE):</strong> Digunakan untuk mengambil prakiraan cuaca publik resmi dari BMKG, memutar tautan stream yang Anda masukkan sendiri, dan membuka halaman web pada Browser Privat.</li>
-      <li><strong>Lokasi (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION):</strong> Bersifat opsional; hanya digunakan secara lokal untuk menentukan wilayah cuaca BMKG dan menghitung jadwal shalat 5 waktu yang akurat. Data lokasi tidak dikirim ke server pengembang.</li>
-      <li><strong>Mikrofon (RECORD_AUDIO):</strong> Hanya digunakan saat Anda secara aktif menekan tombol rekam pada fitur Perekam Suara. Hasil rekaman disimpan lokal di perangkat Anda.</li>
-      <li><strong>Media &amp; Penyimpanan (READ_MEDIA_AUDIO, READ_MEDIA_VIDEO, READ_MEDIA_IMAGES):</strong> Hanya digunakan untuk menampilkan dan memutar musik, video, serta foto lokal Anda di Pemutar Media, Studio Editor, dan Galeri. Akses dokumen menggunakan Android Storage Access Framework (SAF).</li>
-      <li><strong>Notifikasi &amp; Alarm Tepat Waktu (POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM):</strong> Digunakan untuk kontrol pemutar musik di latar belakang, pengingat alarm kustom, dan pengingat waktu shalat 5 waktu.</li>
-      <li><strong>Layanan Latar Belakang Media (FOREGROUND_SERVICE_MEDIA_PLAYBACK):</strong> Digunakan agar pemutar musik tetap berjalan mulus saat layar mati atau saat Anda membuka aplikasi lain.</li>
-    </ul>
+      <h2>1. Data yang Tidak Kami Kumpulkan</h2>
+      <ul>
+        <li>Kami <strong>tidak</strong> mengumpulkan, menyimpan, menjual, atau membagikan data pribadi pengguna (nama, email, nomor telepon, kontak, foto, video, atau dokumen) ke server pihak mana pun.</li>
+        <li>Aplikasi ini <strong>tidak menampilkan iklan</strong> dan <strong>tidak menggunakan Advertising ID</strong> maupun SDK pelacakan pihak ketiga.</li>
+        <li>File yang Anda simpan di <strong>Brankas Privat (Ruang Rahasia)</strong> dienkripsi dan disimpan sepenuhnya di penyimpanan internal perangkat Anda.</li>
+        <li><strong>Browser Privat</strong> secara otomatis menghapus riwayat penjelajahan, cookie, dan cache saat ditutup.</li>
+      </ul>
 
-    <h2>3. Privasi Anak (Children's Privacy)</h2>
-    <p>TerMe Lite ditujukan untuk pengguna berusia 13 tahun ke atas dan tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun.</p>
+      <h2>2. Penggunaan Izin Perangkat (Permissions)</h2>
+      <ul>
+        <li><strong>Internet &amp; Status Jaringan (INTERNET, ACCESS_NETWORK_STATE):</strong> Digunakan untuk mengambil prakiraan cuaca publik resmi dari BMKG, memutar tautan stream yang Anda masukkan sendiri, dan membuka halaman web pada Browser Privat.</li>
+        <li><strong>Lokasi (ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION):</strong> Bersifat opsional; hanya digunakan secara lokal untuk menentukan wilayah cuaca BMKG dan menghitung jadwal shalat 5 waktu yang akurat. Data lokasi tidak dikirim ke server pengembang.</li>
+        <li><strong>Mikrofon (RECORD_AUDIO):</strong> Hanya digunakan saat Anda secara aktif menekan tombol rekam pada fitur Perekam Suara. Hasil rekaman disimpan lokal di perangkat Anda.</li>
+        <li><strong>Media &amp; Penyimpanan (READ_MEDIA_AUDIO, READ_MEDIA_VIDEO, READ_MEDIA_IMAGES):</strong> Hanya digunakan untuk menampilkan dan memutar musik, video, serta foto lokal Anda di Pemutar Media, Studio Editor, dan Galeri. Akses dokumen menggunakan Android Storage Access Framework (SAF).</li>
+        <li><strong>Notifikasi &amp; Alarm Tepat Waktu (POST_NOTIFICATIONS, SCHEDULE_EXACT_ALARM):</strong> Digunakan untuk kontrol pemutar musik di latar belakang, pengingat alarm kustom, dan pengingat waktu shalat 5 waktu.</li>
+        <li><strong>Layanan Latar Belakang Media (FOREGROUND_SERVICE_MEDIA_PLAYBACK):</strong> Digunakan agar pemutar musik tetap berjalan mulus saat layar mati atau saat Anda membuka aplikasi lain.</li>
+      </ul>
 
-    <h2>4. Perubahan Kebijakan Privasi</h2>
-    <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu apabila terdapat pembaruan fitur. Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal pembaruan terbaru.</p>
+      <h2>3. Privasi Anak (Children's Privacy)</h2>
+      <p>TerMe Lite ditujukan untuk pengguna berusia 13 tahun ke atas dan tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun.</p>
 
-    <h2>5. Kontak Pengembang / Contact</h2>
-    <p>Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi pengembang melalui email dukungan yang tertera pada halaman Google Play Store <strong>TerMe Lite</strong>.</p>
-  </div>
-  <div class="footer">&copy; 2026 TerMe Lite (com.dewa.terme) — All Rights Reserved.</div>
+      <h2>4. Perubahan Kebijakan Privasi</h2>
+      <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu apabila terdapat pembaruan fitur. Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal pembaruan terbaru.</p>
+
+      <h2>5. Kontak Pengembang / Contact</h2>
+      <p>Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi pengembang melalui email: <a href="mailto:bangketadm@gmail.com">bangketadm@gmail.com</a>.</p>
+    </div>
+    <div class="footer">&copy; 2026 TerMe Lite (com.dewa.terme) — <a href="index.html">Beranda</a></div>
+  </main>
 </body>
 </html>

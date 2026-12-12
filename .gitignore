@@ -1,0 +1,7 @@
+# File rahasia lokal — JANGAN PERNAH di-push ke GitHub!
+token-github-rahasia.txt
+*token*.txt
+*.keystore
+*.jks
+.env
+.env.*
